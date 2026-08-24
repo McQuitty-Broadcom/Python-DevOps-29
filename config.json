@@ -2,7 +2,7 @@
     "runJCL"                    : "CUST029.PUBLIC.JCL(NDRUNDOG)",
     "endevorEnvironment"        : "DEV",
     "endevorInstance"           : "ENDEVOR",
-    "endevorSubsystem"          : "DOGGOS",
-    "endevorSystem"             : "CUST029",
+    "endevorSubsystem"          : "CUST029",
+    "endevorSystem"             : "DOGGOS",
     "element"                   : "DOGGOS29"
 }
